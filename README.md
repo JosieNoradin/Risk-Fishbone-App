@@ -4,6 +4,8 @@ A cause-and-effect (Ishikawa) tool for project risk registers.
 
 **Created by Dayang Norhayati, Lead Risk Engineer**
 
+I designed this app and built it using [Claude](https://claude.ai), Anthropic's AI assistant.
+
 - Build a fishbone diagram for each project, then save and update it
 - Add a risk ID and score to any cause (optional)
 - Save the diagram as a picture for reports
