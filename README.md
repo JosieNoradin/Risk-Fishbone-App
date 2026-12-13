@@ -28,4 +28,4 @@ Works on Windows 10 and 11. Your diagrams are saved in Documents > Risk Fishbone
 
 ## Copyright
 
-© 2026 Dayang Norhayati. All rights reserved. You may download and use this app for free. Please do not resell, modify or reverse engineer it.
+© 2026 Dayang Norhayati. All rights reserved. You may download and use this app for free. Please do not resell, modify or reverse engineer it, except where the licences of the open source components included in the app allow it.
